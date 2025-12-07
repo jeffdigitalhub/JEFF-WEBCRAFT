@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeff Designs Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <!-- Ticker Scroller -->
+  <div class="ticker-container">
+    <div class="ticker-slide" id="tickerSlide">📞 0702782850</div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#">Jeff Designs Hub</a>
+      <button class="nav-toggle">☰</button>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="contact-cta">
+        <a href="tel:+254702782850" class="phone">0702782850</a>
+        <a class="btn-primary" href="#contact">Get Quote</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Websites that look like premium apps — built for growth.</h1>
+        <p class="lead">We design and develop responsive, fast, and beautiful websites for businesses, creators, and organisations. Stand out — and convert visitors into customers.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Start Project</a>
+          <a class="btn-ghost" href="#portfolio">See Work</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="assets/phone-demo.jpg" alt="Demo App" class="phone-mock" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services, Portfolio, Pricing, About, Contact form... will be added in Step 3 -->
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- ===================== -->
+<!-- Services Section -->
+<!-- ===================== -->
+<section id="services" class="services container">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Web Design & Development</h3>
+      <p>Responsive websites, modern layouts, and clean code that works for any device.</p>
+    </div>
+    <div class="service-card">
+      <h3>Graphic Design & Branding</h3>
+      <p>Logos, brand identity, posters, and visual assets that make your brand shine.</p>
+    </div>
+    <div class="service-card">
+      <h3>E-commerce Websites</h3>
+      <p>Online stores with seamless checkout, secure payments, and product management.</p>
+    </div>
+    <div class="service-card">
+      <h3>Video Editing & Motion Graphics</h3>
+      <p>Promotional videos, social media clips, and animation to capture attention.</p>
+    </div>
+  </div>
+</section>
+<!-- ===================== -->
+<!-- Portfolio Section -->
+<!-- ===================== -->
+<section id="portfolio" class="portfolio container">
+  <h2 class="section-title">Portfolio</h2>
+  <div class="portfolio-grid">
+    <div class="portfolio-card"><img src="assets/portfolio-1.jpg" alt="Portfolio 1"></div>
+    <div class="portfolio-card"><img src="assets/portfolio-2.jpg" alt="Portfolio 2"></div>
+    <div class="portfolio-card"><img src="assets/portfolio-3.jpg" alt="Portfolio 3"></div>
+    <div class="portfolio-card"><img src="assets/portfolio-4.jpg" alt="Portfolio 4"></div>
+  </div>
+</section>
+<!-- ===================== -->
+<!-- Pricing Section -->
+<!-- ===================== -->
+<section id="pricing" class="pricing container">
+  <h2 class="section-title">Pricing Plans</h2>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <h3>Starter</h3>
+      <p class="price">KES 10,000</p>
+      <ul>
+        <li>Simple Website</li>
+        <li>Basic Branding</li>
+        <li>1 Revision</li>
+      </ul>
+      <a class="btn-primary" href="#contact">Select Plan</a>
+    </div>
+    <div class="pricing-card">
+      <h3>Business</h3>
+      <p class="price">KES 30,000</p>
+      <ul>
+        <li>Responsive Website</li>
+        <li>Advanced Branding</li>
+        <li>3 Revisions</li>
+      </ul>
+      <a class="btn-primary" href="#contact">Select Plan</a>
+    </div>
+    <div class="pricing-card">
+      <h3>Premium</h3>
+      <p class="price">KES 50,000</p>
+      <ul>
+        <li>E-commerce Website</li>
+        <li>Full Branding</li>
+        <li>Unlimited Revisions</li>
+      </ul>
+      <a class="btn-primary" href="#contact">Select Plan</a>
+    </div>
+  </div>
+</section>
+<!-- ===================== -->
+<!-- About Section -->
+<!-- ===================== -->
+<section id="about" class="about container">
+  <h2 class="section-title">About Jeff Designs Hub</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Jeff Designs Hub is a creative agency that specializes in web development, graphic design, e-commerce solutions, and video production. We believe in delivering premium-quality work that helps businesses grow online.</p>
+      <p>With a team of experienced designers and developers, we combine creativity and technology to produce stunning digital solutions.</p>
+    </div>
+    <div class="about-img">
+      <img src="assets/team.jpg" alt="Our Team">
+    </div>
+  </div>
+</section>
+<!-- ===================== -->
+<!-- Contact Section -->
+<!-- ===================== -->
+<section id="contact" class="contact container">
+  <h2 class="section-title">Contact Us</h2>
+  <form class="contact-form" action="mailto:jeffdesignshub@gmail.com" method="post">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone">
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
+<!-- ===================== -->
+<!-- Footer -->
+<!-- ===================== -->
+<footer class="footer container">
+  <p>&copy; 2025 Jeff Designs Hub. All rights reserved.</p>
+  <p>Follow us: <a href="https://instagram.com/jeffdesignshub" target="_blank">Instagram</a> | <a href="https://facebook.com/JeffHub" target="_blank">Facebook</a></p>
+</footer>
